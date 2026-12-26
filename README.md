@@ -4,7 +4,7 @@
 
 ---
 
-- I’m currently working on [Vigilant-X](https://github.com/saadobr/Vigilant-X)
+
 - I’m currently learning **Advanced Ethical Hacking, Network Security, & Cloud Infrastructure**
 - I’m looking to collaborate on [Open-Source Cybersecurity Tools & Network Security Projects](https://github.com/saadobr)
 - I’m looking for help with **Advanced Threat Hunting & SIEM Integration**
